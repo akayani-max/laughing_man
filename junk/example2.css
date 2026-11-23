@@ -1,0 +1,17 @@
+p, h1, h2{
+    color: green;
+}
+h2{
+    background-color: yellow;
+}
+h2{
+    font-weight: normal;
+    font-size: 8pt;
+    color: blue;
+}
+/**
+this is a comment
+**/
+h1{
+    color:pink;
+}
