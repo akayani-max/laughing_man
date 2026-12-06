@@ -40,10 +40,14 @@ Array.from(box.children).forEach(
             if(x<=0 || x >=450){
                 dx *=-1;
                 x = Math.max(0,Math.min(x, 450))
+                element.style.borderColor = getColor();
+                element.style.backgroundColor = getColor();
             }
             if(y<=0 || y>=350){
                 dy *=-1;
                 y = Math.max(0, Math.min(y, 350))
+                element.style.borderColor = getColor();
+                element.style.backgroundColor = getColor();
 
             }
             x = x+dx;
