@@ -3,6 +3,11 @@ const TIMER_SPEED = 100;
 const SPEED = 2;
 const firstSquare = document.querySelector("#square")
 
+function getColor(){
+    return "rgb("+ Math.floor(Math.random()*256) + "," +
+    Math.floor(Math.random()*256) + "," +
+    Math.floor(Math.random()*256) + ")";
+}
 firstSquare.style.left = "225px";
 firstSquare.style.top = "175px";
 
