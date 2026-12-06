@@ -8,6 +8,10 @@ function getColor(){
     Math.floor(Math.random()*256) + "," +
     Math.floor(Math.random()*256) + ")";
 }
+
+firstSquare.addEventListener("mouseover",()=>{
+    firstSquare.style.backgroundColor = getColor();
+})
 firstSquare.style.left = "225px";
 firstSquare.style.top = "175px";
 
